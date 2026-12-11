@@ -1,4 +1,9 @@
-/** Songs listed on /radio, newest first. Add new releases at the top. */
+/**
+ * Songs listed on /media, newest first. Add new releases at the top.
+ *
+ * Downloads come from the private Vercel Blob store, using these file names:
+ * "Wendlo - <title>.wav" and "Wendlo - <title>.jpg".
+ */
 
 export type Song = {
   title: string;
@@ -27,3 +32,7 @@ export const SONGS: Song[] = [
   { title: 'Downtown', art: 'downtown', released: 'Jun 21, 2019', writers: 'Jacob Hamilton', genre: 'Alternative', isrc: 'QZFYX1976675', upc: '193662704215' },
   { title: 'Sweet Sleep', art: 'sweet-sleep', released: 'Mar 22, 2019', writers: 'Chelsea Hamilton, Jacob Hamilton, Derek Haukaas', genre: 'Alternative', isrc: 'USCGJ1939995', upc: '193428809833' },
 ];
+
+export const ONE_SHEET = 'Wendlo - One Sheet.pdf';
+
+export const fileName = (song: Song, ext: 'wav' | 'jpg') => `Wendlo - ${song.title}.${ext}`;

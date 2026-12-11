@@ -1,18 +1,18 @@
 /**
- * Password gate for /radio (the page we send to radio stations).
+ * Password gate for /media (the page we send to radio, press and bookers).
  *
  * Uses the browser's own sign-in prompt (HTTP Basic auth), so the site still
- * sets no cookies. Any username works; the password is the RADIO_PASSWORD
+ * sets no cookies. Any username works; the password is the MEDIA_PASSWORD
  * environment variable. This repo is public: never put the password here.
  * With no password configured the page stays closed.
  */
 
 import { NextResponse, type NextRequest } from 'next/server';
 
-export const config = { matcher: ['/radio/:path*'] };
+export const config = { matcher: ['/media/:path*'] };
 
 export function proxy(request: NextRequest) {
-  const password = process.env.RADIO_PASSWORD;
+  const password = process.env.MEDIA_PASSWORD;
   if (!password) {
     return new NextResponse('This page is not set up yet.', { status: 503 });
   }
@@ -32,6 +32,6 @@ export function proxy(request: NextRequest) {
 
   return new NextResponse('Password required.', {
     status: 401,
-    headers: { 'WWW-Authenticate': 'Basic realm="Wendlo radio", charset="UTF-8"' },
+    headers: { 'WWW-Authenticate': 'Basic realm="Wendlo media", charset="UTF-8"' },
   });
 }
