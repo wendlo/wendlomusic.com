@@ -1,6 +1,6 @@
 /**
  * /media — downloads and track details for radio, press and bookers. Unlisted
- * (not in the nav or sitemap, noindex) and passwomd-protected by src/proxy.ts.
+ * (not in the nav or sitemap, noindex) and password-protected by src/proxy.ts.
  * Files are served from a private Vercel Blob store via ./download/[slug].
  */
 

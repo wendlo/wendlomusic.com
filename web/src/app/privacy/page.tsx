@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 /** Re-check the contact address (MX lookup) at most hourly. */
 export const revalidate = 3600;
 
-const LAST_UPDATED = '7 November 2026';
+const LAST_UPDATED = '10 December 2026';
 
 /** Hostname of a Sanity-configured submission webhook, or '' (never throws). */
 function webhookHost(raw: string | undefined): string {
@@ -361,8 +361,8 @@ export default async function PrivacyPage() {
         <section>
           <h2>Cookies and storage</h2>
           <p>
-            This site doesn’t set cookies for visitors and uses no analytics or
-            advertising trackers. What it does use:
+            The public site doesn’t set cookies for visitors, and we use no
+            analytics or advertising trackers. What the site does use:
           </p>
           <ul>
             <li>
@@ -382,6 +382,12 @@ export default async function PrivacyPage() {
             <li>
               <strong>Shopify checkout</strong> opens on Shopify’s pages, which
               set their own cookies under Shopify’s privacy policy.
+            </li>
+            <li>
+              <strong>Media page:</strong> if you enter the password for our
+              downloads page for radio, press and bookers, one cookie
+              (“wendlo_media”) remembers that for 30 days. It’s used for
+              nothing else.
             </li>
             <li>
               <strong>Bot check:</strong> Cloudflare Turnstile (when switched

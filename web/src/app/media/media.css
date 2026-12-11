@@ -63,3 +63,73 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* ---- password screen (/media/unlock) ---- */
+.md-gate form {
+  margin-top: 28px;
+  background: #fff;
+  border: 1px solid #d8cdbb;
+  border-left: 6px solid var(--persimmon);
+  border-radius: 18px;
+  padding: 22px 24px 24px;
+  box-shadow: 0 12px 32px rgba(26, 23, 20, .08);
+}
+
+.md-gate label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.md-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.md-row input {
+  flex: 1 1 12em;
+  min-width: 0;
+  /* 16px stops iPhones zooming in on focus */
+  font: 500 16px var(--nav-font);
+  color: var(--ink);
+  background: var(--bone);
+  border: 1px solid #d8cdbb;
+  border-radius: 999px;
+  padding: 12px 20px;
+}
+
+.md-row button {
+  font: 700 15px var(--nav-font);
+  color: var(--ink);
+  background: var(--butter);
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 26px;
+  cursor: pointer;
+}
+
+.md-row input:focus-visible,
+.md-row button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.pv-doc .md-error {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #9a2f14;
+}
+
+.pv-doc .md-help {
+  margin-top: 24px;
+  font-size: 14px;
+}
+
+.pv-doc.md-gate h1 {
+  margin-top: 36px;
+}
